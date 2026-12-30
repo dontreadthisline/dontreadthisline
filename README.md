@@ -11,8 +11,8 @@ dontreadthisline — 服务端研发 / 手工艺人 / 终身学徒
 
 ```
 b105f00d (HEAD -> main) feat(blog): aha room —— 只记录探索本身
-dead10c  feat: 服务端研发 @ xx-xxx
-c0ffee42 feat: 服务端研发 @ 作业帮 Question.AI
+dead10c  feat: 国际化地图架构  @ 滴滴 
+c0ffee42 feat: 服务端研发      @ 作业帮 
 0ddba11  refactor!: 能源与动力工程 -> 计算机科学技术 · 北京邮电大学 · 硕士
 badc0de  init: 山东理工大学 · 能源与动力工程 · 本科
 ```
